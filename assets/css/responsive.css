@@ -1,0 +1,150 @@
+@media (max-width: 991.98px) {
+  #banner {
+    padding: 40px 0 80px;
+  }
+
+  #banner .slide .bannerImg .offerCard {
+    width: 65px;
+    height: 65px;
+    top: 10px;
+    right: 20px;
+  }
+
+  #banner .slide .bannerImg .offerCard p {
+    font-size: 12px;
+  }
+
+  #banner .slide .bannerImg .offerCard span {
+    font-size: 20px;
+  }
+
+  #banner .slide .bannerText {
+    padding-left: 0;
+    text-align: center;
+    margin-top: 24px;
+  }
+
+  #banner .slide .bannerText h2 {
+    font-size: 32px;
+  }
+
+  #banner .slide .bannerText p {
+    font-size: 13px;
+    margin: 12px auto 20px;
+  }
+
+  /* #banner .leftArrow,
+  #banner .rightArrow {
+    display: none !important;
+  } */
+
+  #banner .slick-dots {
+    bottom: -20px;
+  }
+
+  #service {
+    height: auto;
+    position: relative;
+    padding: 20px 0 0;
+  }
+
+  #service .serviceFeatures {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    transform: none;
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  #service .serviceFeatures .featureItem {
+    border-right: none;
+    border-bottom: 1px solid var(--gray-scale-gray-–-100);
+    padding: 24px 20px;
+    text-align: center;
+    align-items: center;
+  }
+
+  #products {
+    padding: 40px 0 60px;
+  }
+
+  #dealOfTheMonth {
+    padding: 50px 0;
+    text-align: center;
+  }
+
+  #dealOfTheMonth .dealHeading {
+    font-size: 28px;
+  }
+
+  #dealOfTheMonth .dealImg img {
+    max-height: 250px;
+    margin: 20px auto;
+  }
+
+  .promoCard {
+    margin-bottom: 16px;
+  }
+
+  #products .productTabs {
+    gap: 2px;
+    margin-bottom: 24px;
+    font-size: 8px;
+  }
+
+  #featuredProducts {
+    padding: 50px 0 40px;
+  }
+
+  #testimonials {
+    padding: 60px 0 0;
+  }
+
+  .videoBanner {
+    min-height: 300px;
+    margin-top: 30px;
+    margin-bottom: -150px;
+  }
+
+  .videoBanner .videoHeading {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .videoBanner .playBtn {
+    width: 56px;
+    height: 56px;
+  }
+
+  #latestNews {
+    padding: 200px 0 50px;
+  }
+
+  .newsletterForm input {
+    padding: 0 110px 0 16px;
+    font-size: 13px;
+  }
+
+  .newsletterForm button {
+    padding: 0 20px;
+  }
+
+  #footer {
+    padding-top: 40px;
+  }
+
+  .footerBottom {
+    margin-top: 30px;
+    text-align: center;
+  }
+
+  .liveSearchResults {
+    max-height: 320px;
+  }
+
+  body {
+    padding-bottom: 65px;
+  }
+}
